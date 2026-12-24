@@ -1,0 +1,176 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f4f9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 750px;
+    min-height: 80vh;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #243247;
+}
+
+#progress {
+    color: #555;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#question {
+    font-size: 22px;
+    margin-bottom: 25px;
+    color: #263449;
+}
+
+#options {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+button {
+    padding: 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    cursor: pointer;
+    background: white;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+#options button {
+    text-align: left;
+}
+
+#options button:hover:not(:disabled) {
+    background: #edf3ff;
+    border-color: #2878d0;
+}
+
+#options button.selected {
+    border: 2px solid;
+    font-weight: bold;
+}
+
+#options button.correct {
+    background: #d1fae5;
+    border-color: #16a34a;
+    color: #166534;
+}
+
+#options button.wrong {
+    background: #fee2e2;
+    border-color: #dc2626;
+    color: #991b1b;
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+#message {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: auto;
+    padding-top: 35px;
+}
+
+.navigation button {
+    min-width: 110px;
+}
+
+#submit {
+    width: 100%;
+    margin-top: 20px;
+    background: #2878d0;
+    color: white;
+    border: none;
+}
+
+#submit:hover {
+    background: #1d5fa8;
+}
+
+.review-item {
+    border-bottom: 1px solid #ddd;
+    padding: 18px 0;
+}
+
+.correct {
+    color: #15803d;
+}
+
+.incorrect {
+    color: #dc2626;
+}
+
+#result h2 {
+    margin-bottom: 18px;
+}
+
+#result button {
+    margin-top: 20px;
+    width: 100%;
+    background: #2878d0;
+    color: white;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+        align-items: flex-start;
+    }
+
+    .container {
+        min-height: calc(100vh - 24px);
+        padding: 22px 17px;
+    }
+
+    h1 {
+        font-size: 24px;
+        margin-bottom: 25px;
+    }
+
+    #question {
+        font-size: 19px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 13px;
+    }
+
+    .navigation {
+        padding-top: 25px;
+    }
+}

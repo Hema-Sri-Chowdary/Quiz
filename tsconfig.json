@@ -1,0 +1,14 @@
+{
+    "compilerOptions": {
+        "target": "ES2020",
+        "module": "ES2020",
+        "moduleResolution": "bundler",
+        "rootDir": ".",
+        "outDir": "./dist",
+        "strict": true,
+        "noEmitOnError": true,
+        "skipLibCheck": true
+    },
+    "include": ["main.ts", "quiz.ts"],
+    "exclude": ["node_modules", "dist"]
+}
